@@ -1,3 +1,4 @@
+
 const express = require('express');
 
 const app = express();
@@ -8,5 +9,5 @@ app.get('/', (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(Server berjalan di http://localhost:);
+    console.log(`Server berjalan di http://localhost:${PORT}`);
 });
